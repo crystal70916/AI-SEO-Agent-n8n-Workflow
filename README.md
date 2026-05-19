@@ -1,7 +1,5 @@
 ### 📺 Full Video Walkthrough & Setup Guide
 
-Chat interface example: https://articollov2.vercel.app
-
 This repository contains the complete workflow for **Keywordo-kun**, an AI agent specialized in competitor analysis, keyword research, and automated SEO content creation.
 
 It's built for marketers, agencies, and SEO professionals who want to automate their research and writing process. The agent uses a powerful stack to analyze competitors, identify keyword opportunities, and generate high-quality, long-form blog posts.
